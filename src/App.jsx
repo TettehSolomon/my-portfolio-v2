@@ -195,11 +195,11 @@ const projects = [
     stacks: ["WordPress", "PHP", "MySQL", "Elementor", "Custom CSS", "SEO"]
   },
   {
-    title: "Oyetty Foundation",
-    link: "https://oyettyspecialfoundation.com/",
+    title: "Day of Birth Foundation",
+    link: "https://dayofbirthfoundation.org/",
     description:
-      "Designed a nonprofit platform that solved low awareness and weak support coordination for parents of special children. Improved donation pathways, volunteer discovery, and impact communication through structured storytelling and outreach pages.",
-    image: "images/oyetty.png",
+      "Built a nonprofit platform focused on empowering Nigerian students that solved low awareness and weak support coordination for education-driven causes. Improved donation pathways, program visibility, and impact communication through structured storytelling and outreach pages.",
+    image: "images/dobf.png",
     stacks: ["WordPress", "PHP", "MySQL", "Elementor", "Responsive Design"]
   },
   {
